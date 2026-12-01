@@ -1,0 +1,192 @@
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  [32m+[0m create[0m
+
+Terraform will perform the following actions:
+
+[1m  # docker_container.app[0m will be created
+[0m  [32m+[0m[0m resource "docker_container" "app" {
+      [32m+[0m[0m attach                                      = true
+      [32m+[0m[0m bridge                                      = (known after apply)
+      [32m+[0m[0m command                                     = [
+          [32m+[0m[0m "/data/access.log",
+          [32m+[0m[0m "/out",
+        ]
+      [32m+[0m[0m container_logs                              = (known after apply)
+      [32m+[0m[0m container_read_refresh_timeout_milliseconds = 15000
+      [32m+[0m[0m entrypoint                                  = (known after apply)
+      [32m+[0m[0m env                                         = (known after apply)
+      [32m+[0m[0m exit_code                                   = (known after apply)
+      [32m+[0m[0m hostname                                    = (known after apply)
+      [32m+[0m[0m id                                          = (known after apply)
+      [32m+[0m[0m image                                       = "net2008-pa3:1.0"
+      [32m+[0m[0m init                                        = (known after apply)
+      [32m+[0m[0m ipc_mode                                    = (known after apply)
+      [32m+[0m[0m log_driver                                  = (known after apply)
+      [32m+[0m[0m logs                                        = false
+      [32m+[0m[0m memory_reservation                          = 0
+      [32m+[0m[0m must_run                                    = false
+      [32m+[0m[0m name                                        = "pa3-app"
+      [32m+[0m[0m network_data                                = (known after apply)
+      [32m+[0m[0m network_mode                                = "bridge"
+      [32m+[0m[0m read_only                                   = false
+      [32m+[0m[0m remove_volumes                              = true
+      [32m+[0m[0m restart                                     = "no"
+      [32m+[0m[0m rm                                          = false
+      [32m+[0m[0m runtime                                     = (known after apply)
+      [32m+[0m[0m security_opts                               = (known after apply)
+      [32m+[0m[0m shm_size                                    = (known after apply)
+      [32m+[0m[0m start                                       = true
+      [32m+[0m[0m stdin_open                                  = false
+      [32m+[0m[0m stop_signal                                 = (known after apply)
+      [32m+[0m[0m stop_timeout                                = (known after apply)
+      [32m+[0m[0m tty                                         = false
+      [32m+[0m[0m wait                                        = false
+      [32m+[0m[0m wait_timeout                                = 60
+
+      [32m+[0m[0m healthcheck (known after apply)
+
+      [32m+[0m[0m labels {
+          [32m+[0m[0m label = "owner"
+          [32m+[0m[0m value = "1234"
+        }
+
+      [32m+[0m[0m networks_advanced {
+          [32m+[0m[0m aliases      = []
+          [32m+[0m[0m name         = "pa3-net"
+            [90m# (3 unchanged attributes hidden)[0m[0m
+        }
+
+      [32m+[0m[0m volumes {
+          [32m+[0m[0m container_path = "/data"
+          [32m+[0m[0m host_path      = "/home/hp/net2008-pa3/data"
+          [32m+[0m[0m read_only      = true
+            [90m# (2 unchanged attributes hidden)[0m[0m
+        }
+      [32m+[0m[0m volumes {
+          [32m+[0m[0m container_path = "/out"
+          [32m+[0m[0m volume_name    = "pa3-out"
+            [90m# (2 unchanged attributes hidden)[0m[0m
+        }
+    }
+
+[1m  # docker_container.report[0m will be created
+[0m  [32m+[0m[0m resource "docker_container" "report" {
+      [32m+[0m[0m attach                                      = false
+      [32m+[0m[0m bridge                                      = (known after apply)
+      [32m+[0m[0m command                                     = [
+          [32m+[0m[0m "sleep",
+          [32m+[0m[0m "infinity",
+        ]
+      [32m+[0m[0m container_logs                              = (known after apply)
+      [32m+[0m[0m container_read_refresh_timeout_milliseconds = 15000
+      [32m+[0m[0m entrypoint                                  = (known after apply)
+      [32m+[0m[0m env                                         = (known after apply)
+      [32m+[0m[0m exit_code                                   = (known after apply)
+      [32m+[0m[0m hostname                                    = (known after apply)
+      [32m+[0m[0m id                                          = (known after apply)
+      [32m+[0m[0m image                                       = (known after apply)
+      [32m+[0m[0m init                                        = (known after apply)
+      [32m+[0m[0m ipc_mode                                    = (known after apply)
+      [32m+[0m[0m log_driver                                  = (known after apply)
+      [32m+[0m[0m logs                                        = false
+      [32m+[0m[0m memory_reservation                          = 0
+      [32m+[0m[0m must_run                                    = true
+      [32m+[0m[0m name                                        = "pa3-report"
+      [32m+[0m[0m network_data                                = (known after apply)
+      [32m+[0m[0m network_mode                                = "bridge"
+      [32m+[0m[0m read_only                                   = false
+      [32m+[0m[0m remove_volumes                              = true
+      [32m+[0m[0m restart                                     = "no"
+      [32m+[0m[0m rm                                          = false
+      [32m+[0m[0m runtime                                     = (known after apply)
+      [32m+[0m[0m security_opts                               = (known after apply)
+      [32m+[0m[0m shm_size                                    = (known after apply)
+      [32m+[0m[0m start                                       = true
+      [32m+[0m[0m stdin_open                                  = false
+      [32m+[0m[0m stop_signal                                 = (known after apply)
+      [32m+[0m[0m stop_timeout                                = (known after apply)
+      [32m+[0m[0m tty                                         = false
+      [32m+[0m[0m wait                                        = false
+      [32m+[0m[0m wait_timeout                                = 60
+
+      [32m+[0m[0m healthcheck (known after apply)
+
+      [32m+[0m[0m labels {
+          [32m+[0m[0m label = "owner"
+          [32m+[0m[0m value = "1234"
+        }
+
+      [32m+[0m[0m networks_advanced {
+          [32m+[0m[0m aliases      = []
+          [32m+[0m[0m name         = "pa3-net"
+            [90m# (3 unchanged attributes hidden)[0m[0m
+        }
+
+      [32m+[0m[0m ports {
+          [32m+[0m[0m external = 8800
+          [32m+[0m[0m internal = 80
+          [32m+[0m[0m ip       = "0.0.0.0"
+          [32m+[0m[0m protocol = "tcp"
+        }
+
+      [32m+[0m[0m volumes {
+          [32m+[0m[0m container_path = "/out"
+          [32m+[0m[0m volume_name    = "pa3-out"
+            [90m# (2 unchanged attributes hidden)[0m[0m
+        }
+    }
+
+[1m  # docker_image.debian[0m will be created
+[0m  [32m+[0m[0m resource "docker_image" "debian" {
+      [32m+[0m[0m id           = (known after apply)
+      [32m+[0m[0m image_id     = (known after apply)
+      [32m+[0m[0m keep_locally = true
+      [32m+[0m[0m name         = "debian:bookworm-slim"
+      [32m+[0m[0m repo_digest  = (known after apply)
+    }
+
+[1m  # docker_network.net[0m will be created
+[0m  [32m+[0m[0m resource "docker_network" "net" {
+      [32m+[0m[0m driver      = (known after apply)
+      [32m+[0m[0m id          = (known after apply)
+      [32m+[0m[0m internal    = (known after apply)
+      [32m+[0m[0m ipam_driver = "default"
+      [32m+[0m[0m name        = "pa3-net"
+      [32m+[0m[0m options     = (known after apply)
+      [32m+[0m[0m scope       = (known after apply)
+
+      [32m+[0m[0m ipam_config (known after apply)
+    }
+
+[1m  # docker_volume.out[0m will be created
+[0m  [32m+[0m[0m resource "docker_volume" "out" {
+      [32m+[0m[0m driver     = (known after apply)
+      [32m+[0m[0m id         = (known after apply)
+      [32m+[0m[0m mountpoint = (known after apply)
+      [32m+[0m[0m name       = "pa3-out"
+    }
+
+[1mPlan:[0m [0m5 to add, 0 to change, 0 to destroy.
+
+Changes to Outputs:
+  [32m+[0m[0m report_url       = "http://localhost:8800"
+  [32m+[0m[0m student_id_last4 = "1234"
+[0m[1mdocker_image.debian: Creating...[0m[0m
+[0m[1mdocker_volume.out: Creating...[0m[0m
+[0m[1mdocker_network.net: Creating...[0m[0m
+[0m[1mdocker_volume.out: Creation complete after 0s [id=pa3-out][0m
+[0m[1mdocker_image.debian: Creation complete after 1s [id=sha256:e67eeead736ff7bbe258ef088bff683635c561b1fcfefad0806c1df4ab49ce0edebian:bookworm-slim][0m
+[0m[1mdocker_network.net: Creation complete after 2s [id=42bd95f0332a390641b318f04d7e48f822439956522a34e76aa25136fb4188fd][0m
+[0m[1mdocker_container.app: Creating...[0m[0m
+[0m[1mdocker_container.app: Creation complete after 2s [id=02f154ef4d44b9a0dac289c06b33fadae50b150faf992712b72e41228bb189ad][0m
+[0m[1mdocker_container.report: Creating...[0m[0m
+[0m[1mdocker_container.report: Creation complete after 2s [id=d969a4306280718cee42cb66fd9507b983b9dacff8663692c7cdd86a6f3a2e62][0m
+[0m[1m[32m
+Apply complete! Resources: 5 added, 0 changed, 0 destroyed.[0m
+[0m[1m[32m
+Outputs:
+
+[0mreport_url = "http://localhost:8800"
+student_id_last4 = "1234"
