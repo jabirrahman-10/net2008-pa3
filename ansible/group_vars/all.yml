@@ -1,0 +1,13 @@
+# Python inside the container (installed by the bootstrap play)
+ansible_python_interpreter: /usr/bin/python3
+
+# Comes from the Terraform output via run.sh (one place for the value)
+student_id_last4: "{{ lookup('ansible.builtin.env', 'STUDENT_ID_LAST4') }}"
+
+# Paths inside the report container
+summary_path: /out/summary.json
+web_root: /var/www/html
+nginx_site_file: /etc/nginx/sites-enabled/default
+
+# Text on the page
+page_title: NET2008 PA3 log summary
